@@ -158,6 +158,60 @@
         .search-section ul { margin: 0; padding-left: var(--spacing-md); }
         .search-section li { margin: var(--spacing-xs) 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .95rem; }
 
+        .fc {
+            display: inline-block;
+            background: linear-gradient(135deg, #fee2e2, #fecaca);
+            border-left: 3px solid #d0021b;
+            padding: 2px 8px;
+            margin-right: 6px;
+            font-size: 0.85em;
+            font-family: 'IBM Plex Mono', ui-monospace, monospace;
+            line-height: 1.4;
+            border-radius: 4px;
+            vertical-align: middle;
+            color: #d0021b;
+            font-weight: 600;
+        }
+
+        mark.note-highlight {
+            background: rgba(208, 2, 27, 0.15);
+            padding: 1px 4px;
+            border-radius: 3px;
+            border-bottom: 2px solid #d0021b;
+        }
+
+        .fonti-esterne {
+            background: var(--bg-secondary);
+            padding: var(--spacing-lg);
+            padding-left: calc(var(--spacing-lg) + var(--spacing-md));
+            border-radius: 12px;
+            margin: var(--spacing-lg) 0;
+            border-left: 4px solid #d0021b;
+        }
+
+        .fonti-esterne li {
+            margin: var(--spacing-xs) 0;
+            line-height: 1.6;
+        }
+
+        .fonti-esterne a {
+            color: #d0021b;
+            text-decoration: none;
+        }
+
+        .fonti-esterne a:hover {
+            text-decoration: underline;
+        }
+
+        .flash-highlight {
+            animation: flash 1.5s ease-out;
+        }
+
+        @keyframes flash {
+            0% { background-color: rgba(208, 2, 27, 0.3); }
+            100% { background-color: transparent; }
+        }
+
         .chapter-nav {
             display: flex;
             justify-content: space-between;
@@ -165,7 +219,7 @@
             padding-top: var(--spacing-lg);
             border-top: 1px solid var(--border-color);
         }
-        
+
         .nav-link {
             display: inline-flex;
             align-items: center;
@@ -260,9 +314,9 @@
         <div class="editorial-meta">
             <h4>🧾 Meta editoriale</h4>
             <ul>
-                <li><strong>Ultimo aggiornamento:</strong> 2026-02-20 15:00 UTC</li>
-                <li><strong>Stima lettura:</strong> ~21 minuti</li>
-                <li><strong>Riferimenti:</strong> 25 ref</li>
+                <li><strong>Ultimo aggiornamento:</strong> 2026-04-04 10:00 UTC</li>
+                <li><strong>Stima lettura:</strong> ~23 minuti</li>
+                <li><strong>Riferimenti:</strong> 26 ref · 4 fonti esterne</li>
             </ul>
         </div>
 
@@ -276,6 +330,7 @@
                 <li>"cortisolo notifiche stress cronico fisiologia"</li>
                 <li>"infrastrutture pubbliche degrado Italia manutenzione"</li>
                 <li>"app democratization vibe coding creazione attiva"</li>
+                <li>"COVID disuguaglianza Cantillon Oxfam World Bank"</li>
             </ul>
         </div>
 
@@ -454,6 +509,13 @@
 
         <p>I paesi in via di sviluppo stanno già sperimentando questa tensione. <a href="https://fortissimo.substack.com/p/ff125-usa-crollo-di-un-impero">In Nigeria e altri paesi con valute instabili, i cittadini comprano USDT come "dollari digitali" sulla blockchain</a> — non per speculare, ma per sopravvivere all'inflazione. Il risultato paradossale è che il debito americano viene digitalizzato e decentralizzato da chi non ha mai messo piede negli Stati Uniti. La fiducia si sposta dal governo locale a un algoritmo scritto a migliaia di chilometri di distanza. È un voto di sfiducia istituzionale espresso in codice.</p>
 
+        <!-- source: ff.38.2 -->
+        <p><span class="fc">❤️ ff.38.2<br>Il COVID e le disuguaglianze</span> Il COVID-19 non è stato solo una pandemia sanitaria — è stato un acceleratore di disuguaglianze già esistenti. Immaginate una pizza: prima del 2020, le fette erano già tagliate in modo diseguale, ma almeno tutti sedevano allo stesso tavolo. La pandemia ha fatto qualcosa di più subdolo — ha cambiato le dimensioni del tavolo. <a href="https://inequality.org/facts/global-inequality/" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85em;" target="_blank">Secondo inequality.org</a><a id="ref-fonte-8"></a><sup><a href="#fonte-8">[8]</a></sup>, <mark class="note-highlight">i dieci uomini più ricchi del mondo hanno raddoppiato il proprio patrimonio durante la pandemia, passando da 700 a 1.500 miliardi di dollari</mark>, mentre oltre 160 milioni di persone scivolavano sotto la soglia di povertà. Non è un paradosso — è il meccanismo noto come effetto Cantillon: quando una banca centrale inietta liquidità, il denaro fresco raggiunge prima chi è più vicino alla fonte — banche, fondi, grandi aziende — e solo molto dopo, e molto diluito, arriva all'economia reale.</p>
+
+        <p>Il rapporto <a href="https://www.oxfam.org/en/research/inequality-kills" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85em;" target="_blank">Oxfam "Inequality Kills" (2022)</a><a id="ref-fonte-9"></a><sup><a href="#fonte-9">[9]</a></sup> ha quantificato il costo umano: <mark class="note-highlight">la disuguaglianza uccide almeno 21.000 persone al giorno</mark> — per mancato accesso a sanità, cibo, misure anti-crisi climatica. Durante il COVID, un miliardario guadagnava in media 1,3 miliardi di dollari al giorno mentre un lavoratore dei paesi a basso reddito avrebbe impiegato 112 anni per guadagnare quanto un CEO dell'indice S&P 500 guadagna in uno. La pizza non è solo tagliata male — alcune fette sono cresciute mentre il piatto si rimpiccioliva per gli altri.</p>
+
+        <p>La <a href="https://www.worldbank.org/en/topic/poverty/publication/poverty-and-shared-prosperity" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85em;" target="_blank">World Bank</a><a id="ref-fonte-10"></a><sup><a href="#fonte-10">[10]</a></sup> conferma il quadro strutturale: la convergenza globale nella riduzione della povertà, faticosamente costruita in due decenni, ha subito la prima inversione di tendenza dal 1998. <mark class="note-highlight">Il 40% più povero della popolazione mondiale ha perso reddito a un tasso doppio rispetto al 40% più ricco</mark>. E il meccanismo è circolare: chi ha perso reddito ha perso anche accesso a istruzione e sanità, compromettendo la mobilità sociale per un'intera generazione. L'effetto Cantillon non si limita alla finanza — si propaga attraverso ogni istituzione: i sistemi scolastici chiusi hanno colpito più duramente chi non aveva un laptop a casa; i sistemi sanitari sovraccarichi hanno triato, di fatto, per codice postale e reddito. La fiducia come infrastruttura (<span class="fc">🔐 ff.38.4<br>Fiducia come infrastruttura</span>) si sgretola esattamente così: non in un crollo improvviso, ma in una sequenza di micro-tradimenti istituzionali che, sommati, producono sfiducia strutturale. E senza fiducia, nessuna ripresa è possibile — perché la cooperazione richiede la convinzione che le regole valgano per tutti. La prossima pandemia — e <a href="https://www.nature.com/articles/d41586-022-00732-0" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85em;" target="_blank">gli epidemiologi la considerano inevitabile</a><a id="ref-fonte-11"></a><sup><a href="#fonte-11">[11]</a></sup> — troverà società più ricche in aggregato ma più fragili nella distribuzione. L'attenzione alla disuguaglianza (<span class="fc">💻 ff.44.2<br>Accesso come giustizia</span>) non è moralismo: è manutenzione preventiva del tessuto sociale.</p>
+
         <h3>Il futuro della famiglia</h3>
 
         <p>La famiglia tradizionale sta cambiando. Le strutture familiari si diversificano, le relazioni si complicano, le definizioni si espandono. Come suggerisce Bill Perkins in <em>Die with Zero</em>, dovremmo investire nelle esperienze e nelle relazioni piuttosto che accumulare risorse — perché i "dividendi delle esperienze" condivise con chi amiamo sono l'unica ricchezza che cresce nel tempo. Ma il bisogno di appartenenza, di cura reciproca, di legami profondi rimane.</p>
@@ -516,6 +578,14 @@
         <p>La vera connessione non è tecnologica — è umana. Non è digitale — è reale. Non è virtuale — è autentica. Non è efficiente — è empatica. Non è rapida — è profonda.</p>
 
         <p>Il futuro della società è nelle nostre scelte quotidiane. In come trattiamo gli altri. In come usiamo la tecnologia. In come costruiamo le nostre comunità. In come immaginiamo il mondo che vogliamo lasciare.</p>
+
+        <h3>Fonti esterne</h3>
+        <ol class="fonti-esterne" start="8">
+            <li id="fonte-8"><a href="https://inequality.org/facts/global-inequality/" target="_blank">Disuguaglianza globale: fatti e dati aggiornati</a> — inequality.org <a href="#ref-fonte-8">↩</a></li>
+            <li id="fonte-9"><a href="https://www.oxfam.org/en/research/inequality-kills" target="_blank">Oxfam, <em>Inequality Kills</em> (2022): la disuguaglianza uccide</a> — oxfam.org <a href="#ref-fonte-9">↩</a></li>
+            <li id="fonte-10"><a href="https://www.worldbank.org/en/topic/poverty/publication/poverty-and-shared-prosperity" target="_blank">World Bank, <em>Poverty and Shared Prosperity</em>: inversione di tendenza post-COVID</a> — worldbank.org <a href="#ref-fonte-10">↩</a></li>
+            <li id="fonte-11"><a href="https://www.nature.com/articles/d41586-022-00732-0" target="_blank">La prossima pandemia: perché gli epidemiologi la considerano inevitabile</a> — nature.com <a href="#ref-fonte-11">↩</a></li>
+        </ol>
 
         <div class="chapter-nav">
             <a href="natura.html" class="nav-link">← Capitolo precedente: Natura</a>
