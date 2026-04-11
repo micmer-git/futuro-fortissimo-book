@@ -3,3 +3,6 @@
 ff.4.5 | natura | 2026-04-04
 ff.64.4 | tecnologia | 2026-04-04
 ff.38.2 | societa | 2026-04-04
+ff.49.3 | natura | 2026-04-06
+ff.50.3 | tecnologia | 2026-04-06
+ff.59.3 | societa | 2026-04-06
